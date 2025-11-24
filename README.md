@@ -1,9 +1,7 @@
 ## Hola, Soy Stephanie 👋
 
-<!--
-**Clara-steph/Clara-steph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![bannerr](https://github.com/user-attachments/assets/2cb116bb-4969-4e4d-9698-6ed4fbef40c0)
 
-Here are some ideas to get you started:
 
 - 🔭 Actualmenbte trabajo en ateción a clientes ...
 - 🌱 Estoy aprendiendo diseño UX/UI ...
